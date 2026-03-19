@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Lecode2.vcxproj" Id="1c4d5556-a140-4c58-9889-bf26a75206a9" />
+</Solution>
